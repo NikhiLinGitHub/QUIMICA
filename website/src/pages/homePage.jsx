@@ -140,9 +140,7 @@ const HomePage = () => {
       <section id="events" className="events fade-section">
         <div className="events-header">
           <h2>Our Events</h2>
-          <a href="/events" className="all-events-btn">
-          ALL EVENTS
-        </a>
+          <a onClick={() => navigate("/events")} className="all-events-btn">ALL EVENTS</a>
         </div>
         <div className="event-grid">
           <div className="card"><img src="/assets/Innoverse.jpg" alt="Innoverse" />Innoverse</div>
@@ -154,10 +152,8 @@ const HomePage = () => {
       {/*Achievements*/}
       <section id="achievements" className="achievements fade-section">
         <div className="events-header">
-          <h2>Our Achievements</h2>
-          <a href="/achievements" className="all-events-btn">
-          ALL ACHIEVEMENTS
-        </a>
+        <h2>Our Achievements</h2>
+        <a onClick={() => navigate("/achievements")} className="all-events-btn">ALL ACHIEVEMENTS</a>
         </div>
         <div className="achievements-grid">
           <div className="card"><img src="/assets/gate_congrats.jpg" alt="gate_congrats" />Gate Rankers</div>
