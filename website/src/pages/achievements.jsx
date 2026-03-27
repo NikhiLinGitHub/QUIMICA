@@ -159,7 +159,7 @@ const Achievements = () => {
           <div className="achievements-btn">
           <a href="#internships" className="all-events-btn">INTERNSHIPS</a>
           <a href="#psu" className="all-events-btn">PSUs</a>
-          <a href="#exams" className="all-events-btn">COMPITATIVE EXAMS</a>
+          <a href="#exams" className="all-events-btn">COMPETATIVE EXAMS</a>
           <a href="#others" className="all-events-btn">OTHERS</a>
           </div>
         </div>
